@@ -156,3 +156,4 @@ Validate:
 ```bash
 curl -X POST http://localhost:3000/auth/validate -H "Content-Type: application/json" -d '{"token":"Bearer <token>"}'
 ```
+
